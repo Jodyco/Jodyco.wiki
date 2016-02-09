@@ -13,7 +13,7 @@ _Gewenste situatie:_ De student is geconcentreerd aan het werk
 
 ## Vragen aan doelgroep (Individueel)
 - Job
-- Dylan
+- [Dylan] (https://github.com/Jodyco/Jodyco/wiki/20-x-Vragen-aan-doelgroep-%28Dylan%29)
 - [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Coen))
 
 ## Geprioriteerde vragenlijst 
