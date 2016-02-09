@@ -1,10 +1,11 @@
 **M - must haves**
 _deze eisen (requirements) moeten in het eindresultaat terugkomen, zonder deze eisen is het product niet bruikbaar;_
-* A
+* Welke factoren hebben invloed op jouw aandacht?
+* 
 
 **S - should haves**
 _deze eisen zijn zeer gewenst, maar zonder is het product wel bruikbaar_
-* A
+* Wat doe je als je weer gefocust wilt worden?
 
 **C - could haves**
 _deze eisen zullen alleen aan bod komen als er tijd genoeg is_
