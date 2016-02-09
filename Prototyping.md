@@ -21,13 +21,14 @@
 ###Welke actuatoren? (efferent, outputs)
 * Twee motoren die los van elkaar te gebruiken zijn.
 
-###hoe kan ik programmeren?
+###Hoe kan ik programmeren?
 Door middel van een blokflowchart op een webapp (www.edwareapp.com)
 
-###welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
-###welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+###Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
+* Wake-up call (Piepje af laten gaan)
+* Afleiding (Voorbij laten rijden)
+* Fysiek contact (Tegen de persoon aanrijden)
+* TV uitzetten (Via infrarood)
+* 
 
-##Definition of done
-* lijst van inputs en outputs van de Q Edison
-* lijst van bouwstenen voor flows met parameters
-* lijst van voorbeeld cases in volgorde van informativiteit
+###welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
