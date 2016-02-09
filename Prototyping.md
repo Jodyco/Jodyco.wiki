@@ -3,9 +3,8 @@
 ###welke zintuigen heeft een Q Edison (afferent, inputs)
 ###welke actuatoren? (efferent, outputs)
 ###hoe kan ik programmeren?
-
-- welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
--welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+###welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
+###welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
 
 ##Definition of done
 * lijst van inputs en outputs van de Q Edison
