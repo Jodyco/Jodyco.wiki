@@ -26,9 +26,17 @@ Door middel van een blokflowchart op een webapp (www.edwareapp.com)
 
 ###Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
 * Wake-up call (Piepje af laten gaan)
-* Afleiding (Voorbij laten rijden)
+* Afleiding maken (Voorbij laten rijden)
 * Fysiek contact (Tegen de persoon aanrijden)
 * TV uitzetten (Via infrarood)
+* Afleiding verminderen (Deur dichtdoen)
+* Aansporen tot actie (Bijvoorbeeld door je telefoon er op te leggen, en weg te laten rijden. Zodat je hem wel moet gaan halen)
 * 
 
-###welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+
+###Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+
+##Voor een goed...
+###Wat zijn de beperkingen van de Q Edison?
+
+###Welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
