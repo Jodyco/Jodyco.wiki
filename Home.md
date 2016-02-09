@@ -17,4 +17,4 @@ _Gewenste situatie:_ De student is geconcentreerd aan het werk
 - [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Coen))
 
 ## Geprioriteerde vragenlijst 
-[Bekijk hier onze geprioriteerde vragenlijst](http://www.google.nl)
+[Bekijk hier onze geprioriteerde vragenlijst](https://github.com/Jodyco/Jodyco/wiki/Geprioriteerde-vragenlijst)
