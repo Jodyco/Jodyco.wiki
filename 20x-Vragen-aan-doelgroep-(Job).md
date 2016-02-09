@@ -18,4 +18,8 @@
 18. Waar erger je jezelf het meest aan als je afgeleid wordt?
 19. Zijn er momenten dat het fijn is om afgeleid te worden?
 20. Heb je moeite om op eigen kracht weer gefocust te worden?
-21. 
+21. Wat heb jij nodig om weer gefocust te worden?
+22. Zou je een hulpmiddel willen hebben om weer te focussen?
+23. Wanneer zou je geholpen willen worden om gefocust te raken?
+24. Wat zou jou kunnen helpen weer te focussen?
+25. Wat zorgt ervoor dat jij gefocust blijft?
