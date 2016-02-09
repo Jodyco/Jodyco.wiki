@@ -13,5 +13,11 @@
  12. Honger hebben tijdens de les → Geen honger hebben
  13. Vervoersmiddel moeten parkeren → vervoersmiddel geparkeerd hebben
  14. Reizen met ov → Aangekomen op bestemming
- 15. Saaie werkplek hebben → inspirerende werkplek hebben
- 16. 
+ 15. Saaie werkplek hebben → Inspirerende werkplek hebben
+ 16. Afleiding → Geconcentreerd zijn
+ 17. Geen stroom → Stroom
+ 18. Koud hebben → Warm hebben
+ 19. Vragen hebben → Antwoorden hebben
+ 20. Ziek zijn → Beter zijn
+ 21. Schamen voor presentatie → Zeker zijn voor presentatie
+ 22. Afspraak hebben → Afspraak afgezegd
