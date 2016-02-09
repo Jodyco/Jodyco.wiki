@@ -16,5 +16,5 @@
 16. Geen idee wat er deze maand wordt afgeschreven → Op de hoogte zijn van wat er wordt afgeschreven
 17. Stage zoeken → Stage gevonden
 18. Niet weten wat de bedoeling is → Weten wat de bedoeling is
-19. 
-20. 
+19. Documenten afdrukken → Documenten inleveren
+20. Telefoon kopen → Telefoon gekocht
