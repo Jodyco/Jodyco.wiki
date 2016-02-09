@@ -1,10 +1,19 @@
 # Welcome to the Jodyco wiki!
 
-## Ontwerpuitdagingen, vragen, testontwerp
+## Problematische overgangen (Individueel)
 - [Job](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Job))
 - [Dylan](https://github.com/Jodyco/Jodyco/wiki/20-x-Problematische-overgangen-%28Dylan%29)
 - [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Coen))
 
-## Convergeren
-We hebben gekozen voor de problematische overgang **'aandacht verslapt → geconcentreerd bezig'**
+## Convergeren (Gezamenlijk)
+We hebben gekozen voor de problematische overgang **'aandacht verslapt → geconcentreerd bezig'**.
+_Doelgroep:_ Studenten 
+_Huidige situatie:_ De de student is aan het werk en merkt dat zijn aandacht verslapt
+_Gewenste situatie:_ De student is geconcentreerd aan het werk
 
+## Vragen aan doelgroep (Individueel)
+- Job
+- Dylan
+- Coen
+
+## Geprioriteerde vragenlijst 
