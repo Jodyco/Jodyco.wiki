@@ -3,18 +3,21 @@
 3. Concentratie → Afleiding
 4. Zin in koffie → Koffie in handen
 5. Voor de deur staan → Naar het goede lokaal
-6. 
-7. 
-8. 
-9. 
-10.  
-11. 
-12. 
-13. 
-14. 
-15. 
-16. 
-17. 
+6. Zin om te lunchen → Niet weten waar je lunch moet halen
+7. Einde van de les → Begin van de les
+8. Stof niet kennen → Stof beheersen
+9. Denken → Doen
+10. Geen vervoer door sneeuwval → Les volgen
+11. Laptop kopen → Laptop gekocht
+12. Onbekwaam met software → Bekwaam met software
+13. Geen internetverbinding → Internetverbinding
+14. Langzame Wifi → Snelle Wifi
+15. Weinig te besteden → Rond komen
+16. Geen idee wat er deze maand wordt afgeschreven → Op de hoogte zijn van wat er wordt afgeschreven
+17. Stage zoeken → Stage gevonden
 18. 
 19. 
 20. 
+21. 
+22. 
+23. 
