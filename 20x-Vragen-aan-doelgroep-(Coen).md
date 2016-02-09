@@ -11,10 +11,10 @@
 11. Bij wat voor werk wordt jij vaak afgeleid? (Leren, Uitvoeren)
 12. Neem je genoeg pauze tussen je werk door?
 13. Hoe ziet een dag er voor jou uit, wanneer je vrij hebt van school maar je een vak moet leren en een opdracht moet doen voor school.
-14. 
-15. 
-16. 
-17. 
-18. 
-19. Wat voor hulpmiddel zou jij willen helpen tijdens het focussen?
+14. Slaap je voldoende?
+15. Waar liggen jouw interesses?
+16. Hebben deze interesses te maken met een goede focus?
+17. Wat is focus voor jou?
+18. Wat doe je normaal als je afgeleid wordt?
+19. Wat voor hulpmiddel zou jij willen hebben tijdens het focussen?
 20. Denk je dat je door een hulpmiddel beter zou kunnen focussen?
