@@ -8,14 +8,13 @@
 8.  Wat heeft het onderwerp te maken met focussen?
 9.  Helpt tijdsdruk bij het houden van focus?
 10. Waarom verlies jij vaak je aandacht aan het werk?
-
-11. 
-12. 
-13. 
+11. Bij wat voor werk wordt jij vaak afgeleid? (Leren, Uitvoeren)
+12. Neem je genoeg pauze tussen je werk door?
+13. Hoe ziet een dag er voor jou uit, wanneer je vrij hebt van school maar je een vak moet leren en een opdracht moet doen voor school.
 14. 
 15. 
 16. 
 17. 
 18. 
-19. 
-20. 
+19. Wat voor hulpmiddel zou jij willen helpen tijdens het focussen?
+20. Denk je dat je door een hulpmiddel beter zou kunnen focussen?
