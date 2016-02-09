@@ -40,4 +40,3 @@ _deze eisen zullen in dit project niet aan bod komen maar kunnen in de toekomst,
 * Hoe makkelijk ben jij afgeleid op een schaal van 1 tot 5?
 * Hoe vaak op een dag ben jij afgeleid?
 * Hoe vaak leid jij iemand af op een dag?
-* 
