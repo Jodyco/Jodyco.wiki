@@ -2,7 +2,7 @@
 
 ## Problematische overgangen (Individueel)
 - [Job](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Job))
-- [Dylan](https://github.com/Jodyco/Jodyco/wiki/20-x-Problematische-overgangen-%28Dylan%29)
+- [Dylan](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-%28Dylan%29)
 - [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Coen))
 
 ## Convergeren (Gezamenlijk)
@@ -13,7 +13,7 @@ _Gewenste situatie:_ De student is geconcentreerd aan het werk
 
 ## Vragen aan doelgroep (Individueel)
 - [Job] (https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Job))
-- [Dylan] (https://github.com/Jodyco/Jodyco/wiki/20-x-Vragen-aan-doelgroep-%28Dylan%29)
+- [Dylan] (https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-%28Dylan%29)
 - [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Coen))
 
 ## Geprioriteerde vragenlijst 
