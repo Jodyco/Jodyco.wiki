@@ -15,10 +15,10 @@ Termen:
 
 ## Ons onderzoek
 **Vraag**: Heeft de snelheid van de Edison invloed op de duur van het afleggen van het parcours.
-**Hypothese**: Als de snelheid van de Edison gehalveerd wordt, dan duurt het twee keer zo lang voor de Edison om het parcours af te leggen. 
+**Hypothese**: Als er twee Edison's sumoworstelen waarbij verschillende snelheden per Edison geprogrammeerd zijn, dan wint de Edison met de hoogste snelheid.
 
 * Independent variable: Snelheid
-* Dependent variable: Tijd
+* Dependent variable: Winnen/verliezen
 * Controlled variable: Programmering, parcours
 
 ## Link naar video
