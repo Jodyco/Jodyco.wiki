@@ -32,16 +32,20 @@
 *    Geluiden registreren
 
 # Job
-**beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)**
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**
 * Besluit vorming
 * Interpretatie van inkomende informatie
 * Emotie tonen
 * Dingen aanleren / autonomie
 * Pijn ervaren
 
-**beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones**
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 * Afstand zien
 * Registreren van licht
 * Uitvoeren van aangeleerde opdrachten
 * Geluiden registreren
 * Voort bewegen
+
+**Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
+* Perceptie, omdat wij benieuwd zijn naar wat de doelgroep aanzet om een bepaalde actie te ondernemen. 
+* Ambiance van de ruimte aanvoelen, 
