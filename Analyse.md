@@ -1,9 +1,6 @@
 5 aspecten waarin menselijke maat niet en wel van toepassing is op drones (zoals de Q Edison) 
 
-* Job
-* Coen
-* Dylan
-
+# Coen
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**
 * Besluiten nemen 
 * Het hebben van een emotie
