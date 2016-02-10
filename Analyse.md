@@ -16,4 +16,17 @@
 * Warmte/Kou aanvoelen
 * Fysieke ruimte waarnemen
 
-**Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
+# Dylan
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**
+*    Besluitvorming/perceptie
+*    Emotie bij het uitvoeren van acties
+*    Sfeer van de ruimte aanvoelen
+*    Zelf leren
+*    Zelfvoorzienend (autonomie)
+
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
+*    Ruimtelijkheid inschatten
+*    Licht registreren
+*    Objecten vermijden
+*    Jezelf navigeren
+*    Geluiden registreren
