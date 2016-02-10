@@ -14,9 +14,12 @@ DV - Dependent variables
 Hypothese
 
 ## Ons onderzoek
-Vraag: Heeft de snelheid van de Edison invloed op de duur van het afleggen van het parcours.
-Hypothese: Als de snelheid van de Edison gehalveerd wordt, dan duurt het twee keer zo lang voor de Edison om het parcours af te leggen. 
+**Vraag**: Heeft de snelheid van de Edison invloed op de duur van het afleggen van het parcours.
+**Hypothese**: Als de snelheid van de Edison gehalveerd wordt, dan duurt het twee keer zo lang voor de Edison om het parcours af te leggen. 
 
 *Independent variable: Snelheid
 *Dependent variable: Tijd
 *Controlled variable: Programmering, parcours
+
+## Link naar video
+Filmpje
