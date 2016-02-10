@@ -1,9 +1,9 @@
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf**
-* Besluiten nemen (Autonomie)
+* Besluiten nemen 
 * Het hebben van een emotie
 * Ruiken
 * Proeven
-* Leren
+* Leren (Autonomie)
 * Pijn ervaren 
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
