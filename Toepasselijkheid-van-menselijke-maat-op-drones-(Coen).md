@@ -9,10 +9,9 @@
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 * Positie bepalen
 * Opdrachten uitvoeren
-* Licht meten
-* Temperatuur aanvoelen
+* Registreren van licht
+* Warmte/Kou aanvoelen
 * Fysieke ruimte waarnemen
-
 
 
 **Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
