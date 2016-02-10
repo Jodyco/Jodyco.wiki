@@ -3,7 +3,7 @@
 - Besluit vorming
 - Interpretatie van inkomende informatie
 - Emotie tonen 
-- Dingen aanleren
+- Dingen aanleren / autonomie
 - Pijn ervaren
 
 
