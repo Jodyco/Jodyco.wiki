@@ -4,13 +4,15 @@
 * Ruiken
 * Proeven
 * Leren
+* Pijn ervaren 
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
-* Positie
+* Positie bepalen
 * Opdrachten uitvoeren
 * Licht meten
-* 
-* 
+* Temperatuur aanvoelen
+* Fysieke ruimte waarnemen
+
 
 
 **Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
