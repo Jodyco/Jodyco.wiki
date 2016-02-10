@@ -13,5 +13,4 @@
 * Warmte/Kou aanvoelen
 * Fysieke ruimte waarnemen
 
-
 **Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**
