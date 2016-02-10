@@ -8,10 +8,10 @@
 
 
 Termen:
-CV - Controlled variables
-IV - Independent variable
-DV - Dependent variables
-Hypothese
+* CV - Controlled variables
+* IV - Independent variable
+* DV - Dependent variables
+* Hypothese
 
 ## Ons onderzoek
 **Vraag**: Heeft de snelheid van de Edison invloed op de duur van het afleggen van het parcours.
