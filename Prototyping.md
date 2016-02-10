@@ -31,12 +31,22 @@ Door middel van een blokflowchart op een webapp (www.edwareapp.com)
 * TV uitzetten (Via infrarood)
 * Afleiding verminderen (Deur dichtdoen)
 * Aansporen tot actie (Bijvoorbeeld door je telefoon er op te leggen, en weg te laten rijden. Zodat je hem wel moet gaan halen)
-* 
-
+* Spullen weghalen die je nodig hebt om je werk te kunnen doen
+* Edison laten fungeren als wekker, waardoor er actie ondernomen moet worden
+* Signaal afgeven wanneer iemand van houding verandert
+* Focus-timer door middel van wijzers
+* Iemand laten schrikken door een handeling van de Edison
+* Acties laten uitvoeren voor de doelgroep, zodat ze hun tijd beter kunnen verdelen
+* Piepen bij verandering in de omgeving (met name voor licht-verandering bij diepe focus)
+* Radio / Muziek aanzetten wanneer je in versuft raakt
+* Laten klappen, om het apparaat te besturen
 
 ###Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
-
-##Voor een goed...
-###Wat zijn de beperkingen van de Q Edison?
-
-###Welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
+* Zien
+* Horen
+* Ruiken (Door een koffiezetapparaat aan te laten zetten)
+* Voelen
+* Koe/warmte voelen
+* Pijn voelen
+* Evenwicht
+* Bewegingen
