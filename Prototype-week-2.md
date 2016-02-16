@@ -44,4 +44,6 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
 * De Arduino is alleen maar een printplaat, en heeft andere componenten nodig om een functie uit te kunnen voeren.
 * Edison is makkelijk te programmeren d.m.v. drag-and-drop en plaatjes, de Arduino is iets lastiger via Java te programmeren.
 
-## Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
+## In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
+Wij zouden de Q Edison gebruiken voor snelle en makkelijke tests, omdat dit apparaat makkelijk te programmeren is en omdat hij standaard uitgerust is met sensoren en led's.
+De Arduino zouden wij gebruiken wanneer je complexere prototypes zou moeten bouwen, waar de Q Edison elementen mist, kan je dit met Arduino vaak wel.
