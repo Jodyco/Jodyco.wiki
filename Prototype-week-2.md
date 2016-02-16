@@ -1,7 +1,3 @@
-
-## Definition of Done
-individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
-
 ## Arduino Code voor knipperen LED
 
     // Een variabel vullen met de pin waar de led op aangesloten zit
