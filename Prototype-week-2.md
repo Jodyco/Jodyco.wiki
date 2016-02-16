@@ -37,11 +37,11 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
 * Programmeerbaar via de computer
 * Beide apparaten hebben een intern geheugen om programma's te onthouden
 * De mogelijkheden zijn oneindig 
-    "The sky is the limit" - Job
+    'The sky is the limit' - Job
 
 **Verschillen**
 * Edison is niet uitbreidbaar met sensoren
 * De Arduino is alleen maar een printplaat, en heeft andere componenten nodig om een functie uit te kunnen voeren.
 * Edison is makkelijk te programmeren d.m.v. drag-and-drop en plaatjes, de Arduino is iets lastiger via Java te programmeren.
 
-* Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
+## Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
