@@ -2,7 +2,7 @@
 ## Definition of Done
 individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
 
-### Arduino Code voor knipperen LED
+## Arduino Code voor knipperen LED
 
     // Een variabel vullen met de pin waar de led op aangesloten zit
     int ledje = 13;
@@ -25,18 +25,19 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
       delay(20);
     }
 
-### Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing?
+## Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing?
 * Lichtsensor waar beide devices op reageren, zodat ze tegelijk starten
 * Geluidsensor waar beide devices op reageren, zodat ze tegelijk starten
 * Timer, om beide apparaten tegelijk te laten starten
 * Nabijheidssensor, als er iets in de buurt komt, dan gaan beide led's aan
 
 
-### Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino?
+## Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino?
 **Overeenkomst**
 * Programmeerbaar via de computer
 * Beide apparaten hebben een intern geheugen om programma's te onthouden
-* 
+* De mogelijkheden zijn oneindig 
+    "The sky is the limit" - Job
 
 **Verschillen**
 * Edison is niet uitbreidbaar met sensoren
