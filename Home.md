@@ -10,9 +10,7 @@ _Huidige situatie:_ De de student is aan het werk en merkt dat zijn aandacht ver
 _Gewenste situatie:_ De student is geconcentreerd aan het werk
 
 ## Vragen aan doelgroep (Individueel)
-- [Job] (https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Job))
-- [Dylan] (https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-%28Dylan%29)
-- [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Coen))
+([Job] (https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Job)) | [Dylan] (https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-%28Dylan%29) | [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Coen)))
 
 ## Geprioriteerde vragenlijst 
 [Bekijk hier onze geprioriteerde vragenlijst](https://github.com/Jodyco/Jodyco/wiki/Geprioriteerde-vragenlijst)
