@@ -3,7 +3,7 @@
 
 __Aanname__
 
-Ik denk dat een student minder snel afgeleid wordt wanneer er een zacht geluid klinkt.
+Ik denk dat een student minder snel afgeleid wordt wanneer er een zacht geluid klinkt, dan een hard geluid. Ook denk ik dat de duur van het geluid invloed heeft op de snelheid van het afgeleid worden.
 
 
 __Test omschrijving__
