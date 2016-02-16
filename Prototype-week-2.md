@@ -1,14 +1,5 @@
-## ToDo
-* Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.
-   * laat bij beiden de LED snel knipperen
-   * laat bij beiden de LED een morse-code bericht uitzenden
-   * wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing
-
-* Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
-* Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
 
 ## Definition of Done
-code voor het knipperen van de LED in de Arduino, met commentaar
 individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
 
 ### Arduino Code voor knipperen LED
@@ -33,3 +24,21 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
       // 20 milliseconde wachten
       delay(20);
     }
+
+### Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing?
+* Lichtsensor waar beide devices op reageren, zodat ze tegelijk starten
+* Geluidsensor waar beide devices op reageren, zodat ze tegelijk starten
+* Timer, om beide apparaten tegelijk te laten starten
+* Nabijheidssensor, als er iets in de buurt komt, dan gaan beide led's aan
+
+
+### Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
+** Overeenkomst **
+* Programmeerbaar via de computer
+* 
+
+** Verschillen **
+* Edison is niet uitbreidbaar met sensoren
+* De Arduino is alleen maar een printplaat, en heeft andere componenten nodig om een functie uit te kunnen voeren.
+
+* Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
