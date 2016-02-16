@@ -1,5 +1,3 @@
-# WEEK 1
-
 ## Problematische overgangen (Individueel)
 ([Job](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Job)) | [Dylan](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-%28Dylan%29) | [Coen](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Coen)))
 
