@@ -23,8 +23,8 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
     void loop() {
       // put your main code here, to run repeatedly:
       digitalWrite(ledje, HIGH);
-      delay(4000);
+      delay(20);
       digitalWrite(ledje, LOW);
-      delay(4000);
+      delay(20);
     }
 
