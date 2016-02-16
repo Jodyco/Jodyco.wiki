@@ -5,4 +5,4 @@ __Aanname__
 Ik denk dat een student minder snel afgeleid wordt wanneer er een zacht geluid klinkt.
 
 __Test omschrijving__
-Ik wil gaan testen of een gefocuste student  
+Ik wil de studenten een heel simpel spelletje laten doen met een Arduino. Tijdens het spelletje zullen er ergens anders in de ruimte een geluid klinken, de ene keer hard, de andere keer zacht. Niet alleen het volume wil ik testen, maar ook de duur van het geluid. 
