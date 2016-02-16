@@ -49,3 +49,4 @@ De Arduino zouden wij gebruiken wanneer je complexere prototypes zou moeten bouw
 
 ### Sensoren (Coen)
 * SEN-12642 - [Sound Detector](https://www.sparkfun.com/products/12642) $10,95
+* SEN-13285 - [PIR](https://www.sparkfun.com/products/13285) $9,95
