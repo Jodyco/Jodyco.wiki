@@ -43,3 +43,9 @@
 ## In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
 Wij zouden de Q Edison gebruiken voor snelle en makkelijke tests, omdat dit apparaat makkelijk te programmeren is en omdat hij standaard uitgerust is met sensoren en led's.
 De Arduino zouden wij gebruiken wanneer je complexere prototypes zou moeten bouwen, waar de Q Edison elementen mist, kan je dit met Arduino vaak wel.
+
+
+***
+
+### Sensoren (Coen)
+* SEN-12642 - [Sound Detector](https://www.sparkfun.com/products/12642) $10,95
