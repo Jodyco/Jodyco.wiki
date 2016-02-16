@@ -1,4 +1,4 @@
-![Diagram Job](http://imgur.com/BVHLqAv)
+![Diagram Job](http://i.imgur.com/BVHLqAv.png)
 
 **Aanname**
 Mijn aanname is dat een gebruiker in de afgeleide stage weer aan het werk / geconcentreerd te krijgen is door in te spelen op de tijdsduur die geldt voor de taak die ze moeten volbrengen. Door dit duidelijk/helder te krijgen is er op een relatief ongedwongen manier een gebruiker weer te focussen
