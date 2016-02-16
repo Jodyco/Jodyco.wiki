@@ -10,3 +10,21 @@
 ## Definition of Done
 code voor het knipperen van de LED in de Arduino, met commentaar
 individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
+
+### Arduino Code voor knipperen LED
+
+    int ledje = 13;
+
+void setup() {
+  // put your setup code here, to run once:
+  pinMode(ledje, OUTPUT);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  digitalWrite(ledje, HIGH);
+  delay(4000);
+  digitalWrite(ledje, LOW);
+  delay(4000);
+}
+
