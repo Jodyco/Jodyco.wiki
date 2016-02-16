@@ -13,18 +13,23 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
 
 ### Arduino Code voor knipperen LED
 
+    // Een variabel vullen met de pin waar de led op aangesloten zit
     int ledje = 13;
 
+    // De setup doorlopen om de pin's in te stellen
     void setup() {
-      // put your setup code here, to run once:
+      // De ledpin instellen als output
       pinMode(ledje, OUTPUT);
     }
 
+    // Een loop instellen die de hele tijd doorlopen wordt 
     void loop() {
-      // put your main code here, to run repeatedly:
+      // Het voltage 'hoog' wegschrijven naar het ledje
       digitalWrite(ledje, HIGH);
+      // 20 milliseconde wachten
       delay(20);
+      // Het voltage 'hoog' wegschrijven naar het ledje
       digitalWrite(ledje, LOW);
+      // 20 milliseconde wachten
       delay(20);
     }
-
