@@ -31,8 +31,9 @@ Tekst
 
 * __Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?__
 
-Het is belangrijk om te weten over welke cognitieve functies mensen beschikken zodat je hiernaar kan ontwerpen. Zo weet je de beperkingen die mensen hebben en de mogelijkheden.
+Het is belangrijk om te weten over welke cognitieve functies mensen beschikken zodat je hiernaar kan ontwerpen. Zo weet je de beperkingen die mensen hebben en de mogelijkheden. Ook kun je hier op inspelen.
 * Is er een analogie met User Interface Design?
+Mensen leren omgaan met diverse interfaces. Hierdoor leggen mensen bepaalde verbanden (floppy-disc = opslaan, camera = foto maken). 
 * Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v.
 * Hoe verhoudt cognitie zicht tot zoiets als Product Design.
 * Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
