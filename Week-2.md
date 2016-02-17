@@ -3,4 +3,4 @@
 
 __Individuele opdrachten__
 
-[Dylan](https://github.com/Jodyco/Jodyco/wiki/Ontwerpen-week-2-%28Dylan%29) | Job | [Coen](https://github.com/Jodyco/Jodyco/wiki/Ontwerpen-week-2-%28Coen%29)
+[Dylan](https://github.com/Jodyco/Jodyco/wiki/Ontwerpen-week-2-%28Dylan%29) | [Job](https://github.com/Jodyco/Jodyco/wiki/Ontwerpen--week-2-(Job)) | [Coen](https://github.com/Jodyco/Jodyco/wiki/Ontwerpen-week-2-%28Coen%29)
