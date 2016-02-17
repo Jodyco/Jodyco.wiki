@@ -10,3 +10,6 @@ __Individuele opdrachten__
 
 ###Test
 [Test van week 2](https://github.com/Jodyco/Jodyco/wiki/Test-week-2)
+
+###Analyse
+[Analyse van week 2](https://github.com/Jodyco/Jodyco/wiki/Analyse-week-2)
