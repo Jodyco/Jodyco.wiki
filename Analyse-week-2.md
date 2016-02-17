@@ -5,9 +5,10 @@
 [AFBEELDING]
 
 * Wat is de relatie tussen Human-Centerd-Design en Semiotiek. 
-
+Door middel van Semiotiek kun je een Human-Centerd-Design maken. Semiotiek is congnitief, en dat heeft weer te maken met het lerend vermogen van een mens.  
 
 * Bespreek dit aan de hand van het AFORDANCE concept. Maak dit inzichtelijk m.b.v. Schetsen.
-
+xxx
 
 * Bespreek met je team wat het essentiële verschillen zijn tussen de begrippen Humanfactors / Human-centered-design / Neuro-Ethologie. Schrijf dit op een A3.
+xxx
