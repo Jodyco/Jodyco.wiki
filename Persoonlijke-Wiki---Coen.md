@@ -29,7 +29,8 @@ Tekst
 
 **Analyse**
 
-* Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+* __Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?__
+Het is belangrijk om te weten over welke cognitieve functies mensen beschikken omdat je dan weet 
 * Is er een analogie met User Interface Design?
 * Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v.
 * Hoe verhoudt cognitie zicht tot zoiets als Product Design.
