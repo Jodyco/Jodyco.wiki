@@ -1,26 +1,34 @@
 ### Week 1
 **Ontwerpen**
+
 Tekst
 
 **Prototype**
+
 Tekst
 
 **Testen**
+
 Tekst
 
 **Analyse**
+
 
 ### Week 2
 **Ontwerpen**
+
 Tekst
 
 **Prototype**
+
 Tekst
 
 **Testen**
+
 Tekst
 
 **Analyse**
+
 * Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
 * Is er een analogie met User Interface Design?
 * Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v.
