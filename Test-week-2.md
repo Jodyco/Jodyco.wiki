@@ -13,3 +13,6 @@ De reactiesnelheid van onze respondent neemt af zodra er beweging aanwezig is in
 Maak de serie schetsen die benoemen / inzichtelijk maken wat de basis elementen zijn van een gedragsexperiment beschikbaar op de team Wiki.
 
 Reliability, Validity, and Bias 
+
+## Workshop
+Wij hebben gekozen voor de workshop "Hands-On LoRa Workshop" omdat wij het idee hebben dat deze het beste aansluit bij het prototype wat wij willen bouwen en bij dit vak. Lasersnijden en 3D-printen hebben we al eerder kunnen doen in het stadslab op de HRO. Verder leek ons "Workshop Industrial Robotics with Rhino3D" ook wel heel interessant, alleen hadden we geen idee hoe dit zou passen bij ons idee voor het prototype.
