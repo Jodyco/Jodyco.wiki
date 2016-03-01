@@ -25,7 +25,7 @@ Wanneer het niet lukt om de sensor aan de praat te krijgen kun je op internet zo
 
 **Code**
 
-    // Code voor Flying Fish sensor
+    // Code voor Lichtsensor
     
     int sensorPin = A0; // Dit is de pin waar de sensor op zit
     int ledPin = 13; // De pin waar de LED op zit
