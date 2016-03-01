@@ -1,0 +1,1 @@
+Om er voor te zorgen dat mensen rustig kunnen werken zonder afleiding, moeten alle afleiding worden geconstateerd door sensoren. Hier zou 
