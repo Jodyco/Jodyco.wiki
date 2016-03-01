@@ -20,7 +20,7 @@ Doordat hij waarde doorgeeft in het scherm en om dit te bevestigen hebben we een
 
 **Beschrijf de technische eigenschappen van deze sensor**
 
-Het opvangen van en reageren op infrarood licht. 
+Het opvangen van en reageren op infrarood licht. De reactie kan zijn het aansturen van een LED lichtje of bijvoorbeeld een televisie. 
 
 **Wat is een alternatief, als je het niet aan de praat krijgt?**
 
