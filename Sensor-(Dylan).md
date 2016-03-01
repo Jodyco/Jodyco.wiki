@@ -13,11 +13,10 @@ Om de sensor te laten werken heb je nodig:
 * Jumper Cables
 * LED 
 
-**Hoe weet je dat je sensor werkt?**
+**Hoe weet je dat de sensor werkt?**
 -
 
-**Beschrijf de technische eigenschappen van deze sensor**
+**Beschrijf de technische eigenschappen van deze sensor?**
 -
-
-**Wat is een alternatief, als je het niet aan de praat krijgt?**
+**Wat is het alternatief, als je het niet aan de praat krijgt?**
 -
