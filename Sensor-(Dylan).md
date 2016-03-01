@@ -1,6 +1,7 @@
 Ik heb gekozen om aan de slag te gaan met de IR sensor.
 
-IR sensor
+
+![IRsensor](http://sandhyapower.in/wp-content/uploads/2013/09/ir-sensor-for-tv.jpg)
 
 **Wat heb je nodig om de sensor te laten werken?**
 
