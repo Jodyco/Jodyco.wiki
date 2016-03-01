@@ -57,3 +57,5 @@ Wanneer het niet lukt om de sensor aan de praat te krijgen kun je op internet zo
         } 
       
     }
+
+[Filmpje || werkende PIR sensor](https://www.dropbox.com/s/kl3drnq62hrvb1i/20160301_122734.mp4?dl=0)
