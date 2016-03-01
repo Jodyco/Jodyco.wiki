@@ -25,3 +25,4 @@ Om de sensor te laten werken heb je nodig:
 **Wat is een alternatief, als je het niet aan de praat krijgt?**
 
 -
+[FILMPJE](https://www.dropbox.com/s/qfnjn1c80kscd9n/20160301_150056.mp4?dl=0)
