@@ -1,5 +1,6 @@
 Ik heb gekozen om aan de slag te gaan met de PIR bewegingssensor.
 
+![PIR sensor](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/d15fb8/movement-detector-using-the-pir-sensor/Images/sense.jpg)
 
 **Wat heb je nodig om de sensor te laten werken?**
 
