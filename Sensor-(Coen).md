@@ -51,4 +51,4 @@ Wanneer het niet lukt om de sensor aan de praat te krijgen kun je op internet zo
       Serial.println (sensorValue, DEC);
     }
 
-![Lichtsensor 2](https://www.dropbox.com/s/zwyhw2nk4wsy8lh/Bestand%2001-03-16%2013%2052%2023.jpeg?dl=0)
+![Lichtsensor 2](https://www.dropbox.com/s/bsggtdtnfq0amlm/Bestand010316135223.jpeg?dl=0)
