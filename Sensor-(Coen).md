@@ -25,4 +25,28 @@ Wanneer het niet lukt om de sensor aan de praat te krijgen kun je op internet zo
 
 **Code**
 
-    Test
+    // Code voor Flying Fish sensor
+    
+    int sensorPin = A0; // Dit is de pin waar de sensor op zit
+    int ledPin = 13; // De pin waar de LED op zit
+    int sensorValue = 0; // De standaard waarde van de sensor
+     
+    void setup () 
+    {
+      pinMode (ledPin, OUTPUT);
+      Serial.begin (9600);
+    }
+     
+    void loop () 
+    {
+      sensorValue = analogRead (sensorPin);
+    
+      if(sensorValue > 400) {
+        // Dan wordt het donker, dus moet de led aan
+        digitalWrite (ledPin, HIGH);
+      } else {
+        digitalWrite (ledPin, LOW);
+      }
+      
+      Serial.println (sensorValue, DEC);
+    }
