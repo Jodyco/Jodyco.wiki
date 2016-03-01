@@ -16,13 +16,15 @@ Om de sensor te laten werken heb je nodig:
 
 **Hoe weet je dat je sensor werkt?**
 
--
+Doordat hij waarde doorgeeft in het scherm en om dit te bevestigen hebben we een LED laten branden. 
 
 **Beschrijf de technische eigenschappen van deze sensor**
 
--
+Het opvangen van en reageren op infrarood licht. 
 
 **Wat is een alternatief, als je het niet aan de praat krijgt?**
 
--
+Mocht het niet lukken om de ir sensor aan de praat te krijgen, kun je op het internet kijken of er een alternatieve code is die eventueel wel werkt. Er is meer dan genoeg te vinden over deze sensor.
+
+ 
 [FILMPJE](https://www.dropbox.com/s/qfnjn1c80kscd9n/20160301_150056.mp4?dl=0)
