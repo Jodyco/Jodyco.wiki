@@ -10,6 +10,8 @@ De **test fase** was een beetje vaag gegaan in de eerste week. Omdat we bij de p
 
 Bij de laatste fase, de **analyseer fase**, werd het voor mij helemaal vaag. Termen als gewaarwording, perceptie en sensorische leemte passeerde de revue. Deze les was voor mij heel vaag en ik kon mijn aandacht er moeilijk bijhouden met al deze moeilijke termen. Zeker na de intensieve fases voor deze les.
 
+[Link naar Teamblog week 1](https://github.com/Jodyco/Jodyco/wiki/Week-1)
+
 # Week 2
 Nieuwe week, nieuwe kansen
 
