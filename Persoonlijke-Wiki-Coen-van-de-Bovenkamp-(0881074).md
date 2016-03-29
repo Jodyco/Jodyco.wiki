@@ -17,9 +17,14 @@ Bij de laatste fase, de **analyseer fase**, werd het voor mij helemaal vaag. Ter
 [Link naar Teamblog week 1](https://github.com/Jodyco/Jodyco/wiki/Week-1)
 
 # Week 2
-Nieuwe week, nieuwe kansen
+Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde beschrijf de begin- en doelsituatie van het gekozen probleem. Per student moest je een aanname doen en een testopstelling om de aanname te falsifiëren. 
+**Mijn aanname**
+Ik denk dat een student minder snel afgeleid wordt wanneer er een zacht geluid klinkt, dan een hard geluid. Ook denk ik dat de duur van het geluid invloed heeft op de snelheid van het afgeleid worden.
+**Mijn testopstelling**
+Ik wil de studenten een heel simpel spelletje laten doen met een Arduino. Tijdens het spelletje zullen er ergens anders in de ruimte een geluid klinken, de ene keer hard, de andere keer zacht. Niet alleen het volume wil ik testen, maar ook de duur van het geluid.
 
-Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde maak een diagram
+Tijdens de **prototype fase** ben ik aan de slag gegaan met de Arduino en heb ik de opdrachten van de Git gemaakt. Dit ging mij erg makkelijk af, omdat ik al eerder met de Arduino aan het spelen ben geweest. Ook heb ik de verschillen tussen de [Edison en Arduino](https://github.com/Jodyco/Jodyco/wiki/Prototype-week-2) uitgezocht en genoteerd. Mijn conclusie is dan ook dat we de Edison kunnen gebruiken voor snelle tests en de Arduino voor de iets complexere testen.
+
 
 **Wat heb ik geleerd in week 2**
 * Test
@@ -45,4 +50,3 @@ Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde maak een di
 * Test 2
 
 [Link naar Teamblog week 1](https://github.com/Jodyco/Jodyco/wiki/Week-4)
-
