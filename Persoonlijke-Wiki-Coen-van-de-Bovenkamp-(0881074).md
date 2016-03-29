@@ -1,5 +1,5 @@
 # Week 1
-Tijdens de eerste week ben ik vooral bezig geweest met het oriënteren binnen de vakken Ubiquitous Computing & Design Psychology. Tijdens de **ontwerp fase** ben ik bezig geweest met het bedenken van transities/overgangen waar mensen dagelijks mee kampen. Uiteindelijk hebben we één grote hoop gemaakt met de transities van alle teamleden en hebben we gekozen voor de transitie die zich afspeelt als je gefocust aan het werk bent. We willen iets gaan doen met het punt dat mensen afgeleid worden, en mensen weer aan het werk moeten gaan. Mij lijkt dit een hele lastige transitie om iets voor te doen. Ik had zelf liever een iets makkelijkere transitie gekozen omdat je hier beter naar kan ontwerpen. Maar ik wilde niet de spelbreker zijn en ben daarom mee gegaan met deze keuze.
+Tijdens de eerste week ben ik vooral bezig geweest met het oriënteren binnen de vakken Ubiquitous Computing & Design Psychology. Tijdens de **ontwerp fase** ben ik bezig geweest met het bedenken van [transities/overgangen](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Coen)) waar mensen dagelijks mee kampen. Uiteindelijk hebben we één grote hoop gemaakt met de transities van alle teamleden en hebben we gekozen voor de transitie die zich afspeelt als je gefocust aan het werk bent. We willen iets gaan doen met het punt dat mensen afgeleid worden, en mensen weer aan het werk moeten gaan. Mij lijkt dit een hele lastige transitie om iets voor te doen. Ik had zelf liever een iets makkelijkere transitie gekozen omdat je hier beter naar kan ontwerpen. Maar ik wilde niet de spelbreker zijn en ben daarom mee gegaan met deze keuze.
 
 Tijdens de **prototype fase** ben ik aan de slag gegaan met de Q Edison. Ik heb het onderzoeken van dit apparaat als interessant ervaren. Ik vind het altijd leuk om nieuwe dingen te ontdekken en om uit te vogelen hoe het werkt. In de eerste week, is er een duidelijk verband tussen de opdracht op de GitHub en de les. Aan het eind van de les was voor mij duidelijk wat de mogelijkheden waren van het apparaat, en kon ik via de webapp een programmaatje maken voor de Edison.
 
@@ -8,6 +8,9 @@ De **test fase** was een beetje vaag gegaan in de eerste week. Omdat we bij de p
 Bij de laatste fase, de **analyseer fase**, werd het voor mij helemaal vaag. Termen als gewaarwording, perceptie en sensorische leemte passeerde de revue. Deze les was voor mij heel vaag en ik kon mijn aandacht er moeilijk bijhouden met al deze moeilijke termen. Zeker na de intensieve fases voor deze les.
 
 # Week 2
+Nieuwe week, nieuwe kansen
+
+Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde maak een diagram
 
 # Week 3
 
