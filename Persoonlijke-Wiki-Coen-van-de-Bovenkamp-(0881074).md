@@ -21,6 +21,28 @@ Nieuwe week, nieuwe kansen
 
 Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde maak een diagram
 
+**Wat heb ik geleerd in week 2**
+* Test
+* Test 2
+
+[Link naar Teamblog week 2](https://github.com/Jodyco/Jodyco/wiki/Week-2)
+
+
 # Week 3
 
+**Wat heb ik geleerd in week 3**
+* Test
+* Test 2
+
+[Link naar Teamblog week 3](https://github.com/Jodyco/Jodyco/wiki/Week-3)
+
+
+
 # Week 4
+
+**Wat heb ik geleerd in week 4**
+* Test
+* Test 2
+
+[Link naar Teamblog week 1](https://github.com/Jodyco/Jodyco/wiki/Week-4)
+
