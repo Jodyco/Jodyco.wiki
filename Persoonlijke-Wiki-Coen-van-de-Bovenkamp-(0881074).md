@@ -25,6 +25,10 @@ Ik wil de studenten een heel simpel spelletje laten doen met een Arduino. Tijden
 
 Tijdens de **prototype fase** ben ik aan de slag gegaan met de Arduino en heb ik de opdrachten van de Git gemaakt. Dit ging mij erg makkelijk af, omdat ik al eerder met de Arduino aan het spelen ben geweest. Ook heb ik de verschillen tussen de [Edison en Arduino](https://github.com/Jodyco/Jodyco/wiki/Prototype-week-2) uitgezocht en genoteerd. Mijn conclusie is dan ook dat we de Edison kunnen gebruiken voor snelle tests en de Arduino voor de iets complexere testen.
 
+Wederom zijn we in week 2 tijdens prototype fase weer druk bezig geweest met de opdrachten waardoor er weinig tijd was om ons eigen prototype voor te bereiden, daarom hebben we deze **test fase** gebruikt om een experiment voor te bereiden voor de volgende les. De resultaten van deze voorbereiding staan op de [team blog van week 2](https://github.com/Jodyco/Jodyco/wiki/Test-week-2). Deze les waren voor mij de termen 'controlled variables', 'independent variabels' en 'dependent variabels' een stuk duidelijker geworden. Ook het nut van het opstellen van een gecontroleerd experiment zijn voor mij duidelijk nu. Anders weet je niet of het experiment geslaagd is of niet. 
+
+Tijdens de **analyse fase** van deze week hebben we weer enorm veel theorie gehad. 
+
 
 **Wat heb ik geleerd in week 2**
 * Test
