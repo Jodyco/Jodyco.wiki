@@ -3,8 +3,9 @@ Tijdens de eerste week ben ik vooral bezig geweest met het oriënteren binnen de
 
 Tijdens de **prototype fase** ben ik aan de slag gegaan met de Q Edison. Ik het onderzoeken van dit apparaat als interessant ervaren. Ik vind het altijd leuk om nieuwe dingen te ontdekken en om uit te vogelen hoe het werkt. In de eerste week, is er een duidelijk verband tussen de opdracht op de GitHub en de les. Aan het eind van de les was voor mij duidelijk wat de mogelijkheden waren van het apparaat, en kon ik via de webapp een loop maken voor de Edison.
 
+De **test fase** was een beetje vaag gegaan in de eerste week. Omdat we bij de prototype fase alleen bezig waren geweest met het ontdekken van de Edison, hebben we niet nagedacht aan een test om uit te voeren tijdens deze fase. Ik vond dit ook niet duidelijk, uiteindelijk hebben we een test tijdens deze les bedacht. Ook waren voor mij de termen Hypothese en alle soorten variabele voor mij nog erg onduidelijk deze week. Na de eerste les begreep ik het deels, maar het was nog niet super helder voor mij. 
 
-
+Bij de laatste fase, de **analyseer fase**, werd het voor mij helemaal vaag. Termen als gewaarwording, perceptie en sensorische leemte passeerde de revue. Deze les was voor mij heel vaag en ik kon mijn aandacht er moeilijk bijhouden met al deze moeilijke termen. Zeker na de intensieve fases voor deze les.
 
 # Week 2
 
