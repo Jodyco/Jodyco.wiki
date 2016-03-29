@@ -17,7 +17,7 @@ Bij de laatste fase, de **analyseer fase**, werd het voor mij helemaal vaag. Ter
 [Link naar Teamblog week 1](https://github.com/Jodyco/Jodyco/wiki/Week-1)
 
 # Week 2
-Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde beschrijf de begin- en doelsituatie van het gekozen probleem. Per student moest je een aanname doen en een testopstelling om de aanname te falsifiëren. 
+Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde beschrijf de [begin- en doelsituatie](https://github.com/Jodyco/Jodyco/wiki/Begin---Eind-situatie) van het gekozen probleem. Per student moest je een aanname doen en een testopstelling om de aanname te falsifiëren. 
 **Mijn aanname**
 Ik denk dat een student minder snel afgeleid wordt wanneer er een zacht geluid klinkt, dan een hard geluid. Ook denk ik dat de duur van het geluid invloed heeft op de snelheid van het afgeleid worden.
 **Mijn testopstelling**
@@ -25,10 +25,30 @@ Ik wil de studenten een heel simpel spelletje laten doen met een Arduino. Tijden
 
 Tijdens de **prototype fase** ben ik aan de slag gegaan met de Arduino en heb ik de opdrachten van de Git gemaakt. Dit ging mij erg makkelijk af, omdat ik al eerder met de Arduino aan het spelen ben geweest. Ook heb ik de verschillen tussen de [Edison en Arduino](https://github.com/Jodyco/Jodyco/wiki/Prototype-week-2) uitgezocht en genoteerd. Mijn conclusie is dan ook dat we de Edison kunnen gebruiken voor snelle tests en de Arduino voor de iets complexere testen.
 
-Wederom zijn we in week 2 tijdens prototype fase weer druk bezig geweest met de opdrachten waardoor er weinig tijd was om ons eigen prototype voor te bereiden, daarom hebben we deze **test fase** gebruikt om een experiment voor te bereiden voor de volgende les. De resultaten van deze voorbereiding staan op de [team blog van week 2](https://github.com/Jodyco/Jodyco/wiki/Test-week-2). Deze les waren voor mij de termen 'controlled variables', 'independent variabels' en 'dependent variabels' een stuk duidelijker geworden. Ook het nut van het opstellen van een gecontroleerd experiment zijn voor mij duidelijk nu. Anders weet je niet of het experiment geslaagd is of niet. 
+Wederom zijn we in week 2 tijdens prototype fase weer druk bezig geweest met de opdrachten waardoor er weinig tijd was om ons eigen prototype voor te bereiden, daarom hebben we deze **test fase** gebruikt om een experiment voor te bereiden voor de volgende les. De resultaten van deze voorbereiding staan op de [team blog van week 2](https://github.com/Jodyco/Jodyco/wiki/Test-week-2). Tijdens deze les is voor mij duidelijk geworden wat een gecontroleerd experiment is en hoe 'controlled variables', 'independent variabels' en 'dependent variabels' daar een rol in spelen. 
 
-Tijdens de **analyse fase** van deze week hebben we weer enorm veel theorie gehad. 
+De betrouwbaarheid van een test is enorm belangrijk, als je op een ochtend op de weegschaal gaat staan en je weegschaal geeft eerst 60 kilo aan en de tweede keer dat je er op gaat staan, geeft het apparaat 100 kilo aan, dan weet je dat het apparaat niet betrouwbaar is en je er niets mee kan. Wanneer je je onderzoek goed vastlegt, dan is deze reproduceerbaar en kan hij dus opnieuw getest worden als mensen twijfelen aan de uitkomst.
 
+Ik heb me ingeschreven voor de Hands-On LoRa Workshop omdat ik al eerder met lasersnijden bezig ben geweest, en mij het voor dit project interessanter lijkt om iets met sensoren te doen dan met het printen van 3D-objecten.
+
+Tijdens de **analyse fase** van deze week hebben we weer enorm veel theorie gehad. Het ging deze les vooral over perceptie en cognitie. Ik heb even de termen in eigen woorden geschreven.
+
+Perceptie -> Iets waarnemen, en daar een besluit over nemen.
+
+Cognitie -> Alles wat je eigen maakt door te leren, is per definitie cognitief. Het lerend vermogen van mensen.
+Voorbeeld van cognitie: lopen
+
+
+
+Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+Is er een analogie met User Interface Design?
+Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.
+Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+Geldt een dergelijk probleem ook voor onze cognitieve functies?
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?   
 
 **Wat heb ik geleerd in week 2**
 * Test
