@@ -59,6 +59,12 @@ Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloei
 
 # Week 3
 
+Tijdens de **ontwerp fase** van week 3 heb ik gekeken naar de periodieke tabel van enchanted objects om te kijken wat er voor ons concept van toepassing zou kunnen zijn. 
+
+Om er voor te zorgen dat mensen rustig kunnen werken zonder afleiding, moeten alle afleiding worden geconstateerd door sensoren. Omdat het afhankelijk is waar je bent, is het misschien wel interessant om hier een wearable van te maken. Een adaptieve wearable waarin enorm veel sensoren zitten die meten wat jou afleidt. Dit kan door middel van lichaamssensoren maar ook door een microfoon om omgevingsgeluiden/-licht op te merken en hier iets mee te doen. Dit zou dus een combinatie kunnen zijn van een Pebble Watch, Customer Feedback Tower, of misschien wel in je pen. Daarom heb ik niet specifiek voor een product gekozen, maar gekeken naar een combinatie van...
+
+
+
 **Wat heb ik geleerd in week 3**
 * Test
 * Test 2
