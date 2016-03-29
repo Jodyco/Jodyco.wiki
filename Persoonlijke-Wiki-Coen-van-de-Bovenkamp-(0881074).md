@@ -1,5 +1,8 @@
 [Link naar opdrachten](https://github.com/buimf/ubipsych/issues)
+
 [Link naar teamwiki](https://github.com/Jodyco/Jodyco/wiki)
+
+[Link naar beoordelingscriteria](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiPsych)
 
 # Week 1
 Tijdens de eerste week ben ik vooral bezig geweest met het oriënteren binnen de vakken Ubiquitous Computing & Design Psychology. Tijdens de **ontwerp fase** ben ik bezig geweest met het bedenken van [transities/overgangen](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Coen)) waar mensen dagelijks mee kampen. Uiteindelijk hebben we één grote hoop gemaakt met de transities van alle teamleden en hebben we gekozen voor de transitie die zich afspeelt als je gefocust aan het werk bent. We willen iets gaan doen met het punt dat mensen afgeleid worden, en mensen weer aan het werk moeten gaan. Mij lijkt dit een hele lastige transitie om iets voor te doen. Ik had zelf liever een iets makkelijkere transitie gekozen omdat je hier beter naar kan ontwerpen. Maar ik wilde niet de spelbreker zijn en ben daarom mee gegaan met deze keuze. Ook heb ik [20 vragen](https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Coen)) bedacht om aan de doelgroep te stellen.
