@@ -63,11 +63,16 @@ Tijdens de **ontwerp fase** van week 3 heb ik gekeken naar de periodieke tabel v
 
 Om er voor te zorgen dat mensen rustig kunnen werken zonder afleiding, moeten alle afleiding worden geconstateerd door sensoren. Omdat het afhankelijk is waar je bent, is het misschien wel interessant om hier een wearable van te maken. Een adaptieve wearable waarin enorm veel sensoren zitten die meten wat jou afleidt. Dit kan door middel van lichaamssensoren maar ook door een microfoon om omgevingsgeluiden/-licht op te merken en hier iets mee te doen. Dit zou dus een combinatie kunnen zijn van een Pebble Watch, Customer Feedback Tower, of misschien wel in je pen. Daarom heb ik niet specifiek voor een product gekozen, maar gekeken naar een combinatie van...
 
+In de **prototype fase** van week 3 
+
+Met de **test fase** zijn we ons prototype gaan testen...
+
+Tijdens de **analyse fase** ben ik een stuk wijzer geworden wat betreft...
 
 
 **Wat heb ik geleerd in week 3**
-* Test
-* Test 2
+* x
+* x
 
 [Link naar Teamblog week 3](https://github.com/Jodyco/Jodyco/wiki/Week-3)
 
@@ -76,7 +81,7 @@ Om er voor te zorgen dat mensen rustig kunnen werken zonder afleiding, moeten al
 # Week 4
 
 **Wat heb ik geleerd in week 4**
-* Test
-* Test 2
+* x
+* x
 
-[Link naar Teamblog week 1](https://github.com/Jodyco/Jodyco/wiki/Week-4)
+[Link naar Teamblog week 4](https://github.com/Jodyco/Jodyco/wiki/Week-4)
