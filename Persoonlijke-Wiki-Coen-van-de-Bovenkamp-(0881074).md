@@ -38,15 +38,17 @@ Tijdens de **analyse fase** van deze week hebben we weer enorm veel theorie geha
 
 Perceptie -> Iets waarnemen, en daar een besluit over nemen.
 
-Cognitie -> Alles wat je eigen maakt door te leren, is per definitie cognitief. Het lerend vermogen van mensen.
-Voorbeeld van cognitie: lopen
+Cognitie -> Het lerend vermogen van mensen. Alles wat je eigen maakt door te leren, is per definitie cognitief.
+
+Voorbeeld van cognitie: lopen, denken, een taal kennen
+
+Voorbeelden van een cognitief fenomeen: ADHD, autisme, psychomotoriek, etc.
+
+Bij het ontwerpen van producten is het enorm belangrijk om te weten over wat voor cognitieve functies de mens waarvoor je ontwerpt beschikt omdat je hier dan naar kan ontwerpen. Denk hierbij aan de taal, snelheid van informatie verwerking of de vaardigheden om te plannen. Het is daarom ook niet gek dat er een duidelijke analogie is tussen User Interface Design en de cognitieve functies van een mens. Denk bijvoorbeeld aan het icoon wat er gebruikt wordt voor het opslaan, iedereen weet dat zo'n floppy-disc die betekenis heeft. Ook het plaatje van een digitale fotocamera of een lens heeft een bepaalde betekenis, dit is ook gelijk een beperking. Want als je dit icoon over een aantal jaar aan iemand laat zien, dan weet die persoon helemaal niet waar het vandaan komt, "Hoezo een 'camera' om een foto te maken, dit doe je toch gewoon met je telefoon?".
+
+Het verschil tussen een mentaal model en een conceptueel model is redelijk goed uit te leggen. Een mentaal model is de representatie wat een persoon in gedachten heeft over het object waarmee hij een interactie aan gaat. Het conceptueel model is het model wat aan de persoon gegeven is door middel van design en de interface van het product. Een veel gebruikt voorbeeld hiervoor is dat wanneer je naar een bibliotheek gaat, moet je nadenken over hoe je dat bepaalde boek kan gaan vinden (mentale model). Het conceptuele model hiervoor is bijvoorbeeld de interface van de online bibliotheek die het concept van een bibliotheek gepresenteerd.
 
 
-
-Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
-Is er een analogie met User Interface Design?
-Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
-belangrijkheid m.b.t. CMD? B.v.
 Hoe verhoudt cognitie zicht tot zoiets als Product Design.
 Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
 Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
