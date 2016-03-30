@@ -48,12 +48,7 @@ Bij het ontwerpen van producten is het enorm belangrijk om te weten over wat voo
 
 Het verschil tussen een mentaal model en een conceptueel model is redelijk goed uit te leggen. Een mentaal model is de representatie wat een persoon in gedachten heeft over het object waarmee hij een interactie aan gaat. Het conceptueel model is het model wat aan de persoon gegeven is door middel van design en de interface van het product. Een veel gebruikt voorbeeld hiervoor is dat wanneer je naar een bibliotheek gaat, moet je nadenken over hoe je dat bepaalde boek kan gaan vinden (mentale model). Het conceptuele model hiervoor is bijvoorbeeld de interface van de online bibliotheek die het concept van een bibliotheek gepresenteerd.
 
-
-Hoe verhoudt cognitie zicht tot zoiets als Product Design.
-Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
-Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
-Geldt een dergelijk probleem ook voor onze cognitieve functies?
-Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?   
+Als we gaan kijken naar multimedia uitingen die zijn gebaseerd op de cognitieve functies van de mens dan kan je vrijwel alles opnoemen. Ik hoef niet na te denken als ik een knop zie, dat ik er op kan drukken. Of wanneer ik een pijltje naar links zie, dat het de betekenis heeft dat je terug kan gaan.
 
 **Wat heb ik geleerd in week 2**
 * Test
