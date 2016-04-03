@@ -69,6 +69,45 @@ Met de **test fase** zijn we ons prototype gaan testen...
 
 Tijdens de **analyse fase** ben ik een stuk wijzer geworden wat betreft...
 
+Topologie bij communicatie
+- Keten (doorgeven)
+- Wiel (één centraal punt)
+- Compleet netwerk (alles staat met elkaar in verbinding) (de enige wat adaptief kan zijn)
+
+Zender-ontvanger model
+1 Het is voor mensen onmogelijk niet te communiceren
+2 De wet van de wederzijdse invloed
+3 Communicatie kent twee kanten (de inhoud en de relatie)
+
+Communicatie is de verzameling van signalen die waargenomen en geïnterpreteerd kunnen worden, al dan niet overeenkomstig de bedoeling van de zender.
+
+Communicatie selectiemechanisme
+- waarneming 
+- interpretatie
+
+Ruis
+Fysieke ruis 				Geluid van de afzuiging
+Fysiologische ruis			Lichamelijk: hartslag, verhoogde bloeddruk, ademhaling
+(Sociaal) Psychologische ruis	Haasten om bij de les te komen
+Semantische ruis			Taal niet snappen, problemen met de symboliek
+
+
+De manier waarop mensen de wereld proberen te begrijpen door te streven naar emotionele verbondenheid.
+Emotionele verbondenheid > Representatie van de wereld
+
+“Alle gedrag is communicatie”
+“Communication constitutes reality”
+“Er is geen effectieve communicatie zonder emotie”
+
+
+Intermenselijke communicatie
+Controle
+Identiteit
+Sociale interactie
+Emotionele expressie
+
+
+Voor ons onderzoek: Cognitief load
 
 **Wat heb ik geleerd in week 3**
 * x
