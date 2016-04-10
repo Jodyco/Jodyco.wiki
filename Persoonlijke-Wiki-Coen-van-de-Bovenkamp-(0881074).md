@@ -2,8 +2,6 @@
 
 [Link naar teamwiki](https://github.com/Jodyco/Jodyco/wiki)
 
-[Link naar beoordelingscriteria](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiPsych)
-
 # Week 1
 Tijdens de eerste week ben ik vooral bezig geweest met het oriënteren binnen de vakken Ubiquitous Computing & Design Psychology. Tijdens de **ontwerp fase** ben ik bezig geweest met het bedenken van [transities/overgangen](https://github.com/Jodyco/Jodyco/wiki/20x-Problematische-overgangen-(Coen)) waar mensen dagelijks mee kampen. Uiteindelijk hebben we één grote hoop gemaakt met de transities van alle teamleden en hebben we gekozen voor de transitie die zich afspeelt als je gefocust aan het werk bent. We willen iets gaan doen met het punt dat mensen afgeleid worden, en mensen weer aan het werk moeten gaan. Mij lijkt dit een hele lastige transitie om iets voor te doen. Ik had zelf liever een iets makkelijkere transitie gekozen omdat je hier beter naar kan ontwerpen. Maar ik wilde niet de spelbreker zijn en ben daarom mee gegaan met deze keuze. Ook heb ik [20 vragen](https://github.com/Jodyco/Jodyco/wiki/20x-Vragen-aan-doelgroep-(Coen)) bedacht om aan de doelgroep te stellen.
 
@@ -14,10 +12,12 @@ De **test fase** was een beetje vaag gegaan in de eerste week. Omdat we bij de p
 Bij de laatste fase, de **analyseer fase**, werd het voor mij helemaal vaag. Termen als gewaarwording, perceptie en sensorische leemte passeerde de revue. Deze les was voor mij heel vaag en ik kon mijn aandacht er moeilijk bijhouden met al deze moeilijke termen. Zeker na de intensieve fases voor deze les.
 
 **Wat heb ik geleerd in week 1**
-* Test
-* Test 2
+* Beginselen van de werking van een gecontroleerd experiment (+ de termen die hierbij komen kijken)
+* Kennis gemaakt met de Q Edison
+* Kennis gemaakt met de termen 'gewaarwording', 'perceptie' en 'cognitie'
+* Wat sensorische leemte is
 
-[Link naar Teamblog week 1](https://github.com/Jodyco/Jodyco/wiki/Week-1)
+[Link naar Teamblog week 1](https://stud.hosted.hr.nl/0885687/ubiPsych/week-1/)
 
 # Week 2
 Ik begon de week wederom met de **ontwerp fase**. De opdracht luidde beschrijf de [begin- en doelsituatie](https://github.com/Jodyco/Jodyco/wiki/Begin---Eind-situatie) van het gekozen probleem. Per student moest je een aanname doen en een testopstelling om de aanname te falsifiëren. 
@@ -37,11 +37,8 @@ Ik heb me ingeschreven voor de Hands-On LoRa Workshop omdat ik al eerder met las
 Tijdens de **analyse fase** van deze week hebben we weer enorm veel theorie gehad. Het ging deze les vooral over perceptie en cognitie. Ik heb even de termen in eigen woorden geschreven.
 
 Perceptie -> Iets waarnemen, en daar een besluit over nemen.
-
 Cognitie -> Het lerend vermogen van mensen. Alles wat je eigen maakt door te leren, is per definitie cognitief.
-
 Voorbeeld van cognitie: lopen, denken, een taal kennen
-
 Voorbeelden van een cognitief fenomeen: ADHD, autisme, psychomotoriek, etc.
 
 Bij het ontwerpen van producten is het enorm belangrijk om te weten over wat voor cognitieve functies de mens waarvoor je ontwerpt beschikt omdat je hier dan naar kan ontwerpen. Denk hierbij aan de taal, snelheid van informatie verwerking of de vaardigheden om te plannen. Het is daarom ook niet gek dat er een duidelijke analogie is tussen User Interface Design en de cognitieve functies van een mens. Denk bijvoorbeeld aan het icoon wat er gebruikt wordt voor het opslaan, iedereen weet dat zo'n floppy-disc die betekenis heeft. Ook het plaatje van een digitale fotocamera of een lens heeft een bepaalde betekenis, dit is ook gelijk een beperking. Want als je dit icoon over een aantal jaar aan iemand laat zien, dan weet die persoon helemaal niet waar het vandaan komt, "Hoezo een 'camera' om een foto te maken, dit doe je toch gewoon met je telefoon?".
@@ -51,10 +48,12 @@ Het verschil tussen een mentaal model en een conceptueel model is redelijk goed 
 Als we gaan kijken naar multimedia uitingen die zijn gebaseerd op de cognitieve functies van de mens dan kan je vrijwel alles opnoemen. Ik hoef niet na te denken als ik een knop zie, dat ik er op kan drukken. Of wanneer ik een pijltje naar links zie, dat het de betekenis heeft dat je terug kan gaan.
 
 **Wat heb ik geleerd in week 2**
-* Test
-* Test 2
+* Hoe je een onderzoek opstelt; Hypothese, vraagstelling, aanname, 
+* Mogelijkheden van een Q Edison
+* Mogelijkheden van een Arduino
+* Dat je testopstelling betrouwbaar moet zijn
 
-[Link naar Teamblog week 2](https://github.com/Jodyco/Jodyco/wiki/Week-2)
+[Link naar Teamblog week 2](https://stud.hosted.hr.nl/0885687/ubiPsych/week-2/)
 
 
 # Week 3
@@ -113,7 +112,7 @@ Voor ons onderzoek: Cognitief load
 * x
 * x
 
-[Link naar Teamblog week 3](https://github.com/Jodyco/Jodyco/wiki/Week-3)
+[Link naar Teamblog week 3](https://stud.hosted.hr.nl/0885687/ubiPsych/week-3/)
 
 
 
@@ -123,4 +122,4 @@ Voor ons onderzoek: Cognitief load
 * x
 * x
 
-[Link naar Teamblog week 4](https://github.com/Jodyco/Jodyco/wiki/Week-4)
+[Link naar Teamblog week 4](https://stud.hosted.hr.nl/0885687/ubiPsych/week-4/)
