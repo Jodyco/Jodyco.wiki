@@ -87,12 +87,17 @@ Semantische ruis			Taal niet snappen, problemen met de symboliek
 
 
 # Week 4
+Toen we ons gingen inlezen in de ontwerpopdracht van de **ontwerp fase** van deze week, concludeerde ik dat we nog geen prototype hadden, maar alleen een test. We zijn dus als een speer oplossingen gaan bedenken en ontwerpen om een goed prototype te bouwen. We hebben gekeken naar de testresultaten en hebben besloten om iets met licht te gaan doen. We wilde een focus-licht gaan maken.
 
+Bij de **prototype fase** zijn we is na gaan denken hoe we dit konden gaan bouwen. We hadden bedacht dat we de kleuren licht wilde gaan testen, waarbij het het fijnst lezen is. Ook hierbij hadden we een hypothese en een vraag bedacht. Snel hadden we alles met Arduino in elkaar geknutseld.
 
+Na het prototype te hebben gebouwd zijn we de **test fase** in gegaan. We hebben een aantal deelnemers uitgenodigd om te lezen bij drie verschillende kleuren. Hierna hebben we vragen gesteld over het licht tijdens het lezen. Ik vond dit heel handig, je kan zo heel snel testen wat mensen er van vinden. In een dag (als het zonder opdrachten was geweest, in één ochtend) krijg je enorm veel input op je test.
+
+Tijdens de **analyse fase** hebben we het vooral gehad over de Theory of mind waarbij het draait om het projecteren van onze gedachten op andere mensen. Hiermee probeer je voor te stellen wat een ander waarneemt, voelt of denkt. Eigenlijk verplaats je je in het gevoelsleven van een ander. 
 
 **Wat heb ik geleerd in week 4**
-* x
-* x
+* Dat je door een simpel prototype te bouwen, heel snel input kunt krijgen over je prototype
+* Wat Theory of Mind inhoudt
 
 [Link naar Teamblog week 4](https://stud.hosted.hr.nl/0885687/ubiPsych/week-4/)
 
