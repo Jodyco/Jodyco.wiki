@@ -60,7 +60,7 @@ Als we gaan kijken naar multimedia uitingen die zijn gebaseerd op de cognitieve 
 
 Tijdens de **ontwerp fase** van week 3 heb ik gekeken naar de periodieke tabel van enchanted objects om te kijken wat er voor ons concept van toepassing zou kunnen zijn. 
 
-Om er voor te zorgen dat mensen rustig kunnen werken zonder afleiding, moeten alle afleiding worden geconstateerd door sensoren. Omdat het afhankelijk is waar je bent, is het misschien wel interessant om hier een wearable van te maken. Een adaptieve wearable waarin enorm veel sensoren zitten die meten wat jou afleidt. Dit kan door middel van lichaamssensoren maar ook door een microfoon om omgevingsgeluiden/-licht op te merken en hier iets mee te doen. Dit zou dus een combinatie kunnen zijn van een Pebble Watch, Customer Feedback Tower, of misschien wel in je pen. Daarom heb ik niet specifiek voor een product gekozen, maar gekeken naar een combinatie van...
+Om er voor te zorgen dat mensen rustig kunnen werken zonder afleiding, moeten alle afleiding worden geconstateerd door sensoren. Omdat het afhankelijk is waar je bent, is het misschien wel interessant om hier een wearable van te maken. Een adaptieve wearable waarin enorm veel sensoren zitten die meten wat jou afleidt. Dit kan door middel van lichaamssensoren maar ook door een microfoon om omgevingsgeluiden/-licht op te merken en hier iets mee te doen. Dit zou dus een combinatie kunnen zijn van een Pebble Watch, Customer Feedback Tower, of misschien wel in je pen. Daarom heb ik niet specifiek voor een product gekozen, maar gekeken naar een combinatie van meerdere.
 
 In de **prototype fase** van week 3 
 
@@ -123,3 +123,13 @@ Voor ons onderzoek: Cognitief load
 * x
 
 [Link naar Teamblog week 4](https://stud.hosted.hr.nl/0885687/ubiPsych/week-4/)
+
+# Expo
+
+Zoals ik ook al op het teamblog omschreven heb, was het voor niemand duidelijk dat de expo in het teken stond van experimenten uitvoeren. Gelukkig hebben wij ons prototype kunnen testen omdat we ons prototype heel ver af hadden. 
+
+Ik was erg blij met de feedback van Raoul, deze was heel opbouwend en zorgde ervoor dat ik actief ging nadenken over wat we van de afgelopen weken allemaal hebben verwerkt in ons prototype. Welk cognitief fenomeen, maar ook waarom we hebben gekozen voor licht i.p.v. geluid. 
+
+Feedback van andere docenten, was vooral dat we de verkeerde state zouden hebben uitgewerkt. Ik vind niet dat dit goede feedback is, en naar mijn mening is dat een beetje laat in het proces om dat te constateren. Als je kijkt naar hoe de afgelopen tijd is les gegeven en hoe er is gereageerd op de problemen vanuit studenten, vind ik dat dit soort feedback niet op zijn plaats is. 
+
+Ik heb het idee dat ik redelijk wat geleerd heb, maar wanneer de vakken gesplitst zouden zijn gegeven zou ik meer hebben geleerd. Als ik kijk naar ons groepje, is er één iemand geweest die zich heeft beziggehouden met de Arduino, één iemand die zich vooral druk heeft gemaakt over de theorie van Design Psychologie, en de anderen met de rest van het vak. Hierdoor leert niemand alles, dus wanneer je iemand anders uit mijn team zou vragen over de termen 
