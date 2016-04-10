@@ -1,5 +1,13 @@
 # JoDyCo Wiki:
 
+Vanaf maandag 11 april rond 15:00 uur zullen onze opdrachten te zien zijn via de volgende links.
+
+* [Team Blog Jodycojo] (https://stud.hosted.hr.nl/0885687/ubiPsych/)
+* [Persoonlijke Wiki Coen van de Bovenkamp] (https://github.com/Jodyco/Jodyco/wiki/Persoonlijke-Wiki-Coen-van-de-Bovenkamp-(0881074))
+
+
+Hieronder staan de opdrachten per week van de Git. Deze opdrachten hebben we uitgewerkt op onze teamblog geplaatst.
+
 * [Opdrachten week 1] (https://github.com/Jodyco/Jodyco/wiki/Week-1)
 * [Opdrachten week 2] (https://github.com/Jodyco/Jodyco/wiki/Week-2)
 * [Opdrachten week 3] (https://github.com/Jodyco/Jodyco/wiki/Week-3)
