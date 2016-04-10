@@ -4,6 +4,7 @@ Vanaf maandag 11 april rond 15:00 uur zullen onze opdrachten te zien zijn via de
 
 * [Team Blog Jodycojo] (https://stud.hosted.hr.nl/0885687/ubiPsych/)
 * [Persoonlijke Wiki Coen van de Bovenkamp] (https://github.com/Jodyco/Jodyco/wiki/Persoonlijke-Wiki-Coen-van-de-Bovenkamp-(0881074))
+* [Persoonlijke Wiki Job Hanemaaijer] (https://github.com/Jodyco/Jodyco/wiki/Persoonlijke-Wiki-Job-Hanemaaijer-(0885687))
 
 
 Hieronder staan de opdrachten per week van de Git. Deze opdrachten hebben we uitgewerkt op onze teamblog geplaatst.
