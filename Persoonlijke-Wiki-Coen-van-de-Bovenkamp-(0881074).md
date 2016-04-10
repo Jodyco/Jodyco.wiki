@@ -62,9 +62,9 @@ Tijdens de **ontwerp fase** van week 3 heb ik gekeken naar de periodieke tabel v
 
 Om er voor te zorgen dat mensen rustig kunnen werken zonder afleiding, moeten alle afleiding worden geconstateerd door sensoren. Omdat het afhankelijk is waar je bent, is het misschien wel interessant om hier een wearable van te maken. Een adaptieve wearable waarin enorm veel sensoren zitten die meten wat jou afleidt. Dit kan door middel van lichaamssensoren maar ook door een microfoon om omgevingsgeluiden/-licht op te merken en hier iets mee te doen. Dit zou dus een combinatie kunnen zijn van een Pebble Watch, Customer Feedback Tower, of misschien wel in je pen. Daarom heb ik niet specifiek voor een product gekozen, maar gekeken naar een combinatie van meerdere.
 
-In de **prototype fase** van week 3 
+Wederom hebben we tijdens de **prototype fase** nagedacht over een testopstelling voor de test fase. Dit maal hebben we de reactiesnelheid van mensen getest, maar dan wel met visuele afleiding. Samen met mijn team ben ik gaan uitproberen hoe we dit het beste konden testen. We hebben met behulp van Arduino een testopstelling gemaakt, waarbij er een lampje gaat branden die je kunt uitzetten met een knopje. Eén iemand uit ons team had een afstandbediening waarmee je het lampje kon activeren. De tijd tussen het moment dat het lampje aan ging, en het moment dat het knopje werd ingedrukt hebben we gemeten. Wanneer er afleiding was hebben we dit genoteerd en zo hebben we gekeken of de reactiesnelheid afneemt wanneer er visuele afleiding is.  
 
-Met de **test fase** zijn we ons prototype gaan testen...
+Met de **test fase** zijn we dit prototype gaan testen met een leuk resultaat. Het blijkt namelijk zo te zijn dat wanneer er visuele afleiding is, de reactiesnelheid afneemt. Dit hebben we bij verschillende mensen uitgeprobeerd, zowel mannen als vrouwen. Ik vond dit een hele leuke en interessante manier van testen. Heel speels maar toch serieus.
 
 Tijdens de **analyse fase** ben ik een stuk wijzer geworden wat betreft...
 
@@ -132,4 +132,4 @@ Ik was erg blij met de feedback van Raoul, deze was heel opbouwend en zorgde erv
 
 Feedback van andere docenten, was vooral dat we de verkeerde state zouden hebben uitgewerkt. Ik vind niet dat dit goede feedback is, en naar mijn mening is dat een beetje laat in het proces om dat te constateren. Als je kijkt naar hoe de afgelopen tijd is les gegeven en hoe er is gereageerd op de problemen vanuit studenten, vind ik dat dit soort feedback niet op zijn plaats is. 
 
-Ik heb het idee dat ik redelijk wat geleerd heb, maar wanneer de vakken gesplitst zouden zijn gegeven zou ik meer hebben geleerd. Als ik kijk naar ons groepje, is er één iemand geweest die zich heeft beziggehouden met de Arduino, één iemand die zich vooral druk heeft gemaakt over de theorie van Design Psychologie, en de anderen met de rest van het vak. Hierdoor leert niemand alles, dus wanneer je iemand anders uit mijn team zou vragen over de termen 
+Ik heb het idee dat ik redelijk wat geleerd heb, maar wanneer de vakken gesplitst zouden zijn gegeven zou ik meer hebben geleerd. Als ik kijk naar ons groepje, is er één iemand geweest die zich heeft beziggehouden met de Arduino, één iemand die zich vooral druk heeft gemaakt over de theorie van Design Psychologie, en de anderen met de rest van het vak. Hierdoor leert niemand alles, dus wanneer je iemand anders uit mijn team zou vragen over de termen 'cognitief fenomeen' of juist over een loop in de Arduino code, zouden ze hier waarschijnlijk weinig over kunnen vertellen.
