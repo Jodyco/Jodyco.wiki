@@ -11,8 +11,8 @@ We kregen wij wat theorie mee die wij moesten toepassen. Zo moesten wij een test
 Hierna hadden wij de fase analyseren. Deze fase was in principe heel erg interessant maar wij hadden deze op een verkeerd moment. Na de eerdere fases waarin het lastig was om te begrijpen wat er precies verwacht werd van ons tijdens dit vak, moesten wij nog een hele tijd luisteren naar een heleboel theorie met zware termen als ’sensorische leemte’. Door een teveel aan cognitieve lading (ook geleerd), was het dan ook erg lastig de aandacht er bij te houden. Wat jammer is want de momenten die mij zijn bijgebleven vindt ik erg interessant en nuttig voor de toekomst. 
 
 
-
 **Reflectie op week 1** 
+
 Als ik week 1 in één woord zou moeten omschrijven zou ik zeggen ’verwarrend’. De samenhang van de fases was mij dan ook volledig onduidelijk. Verder had ik het gevoel continue achter de feiten aangelopen omdat wij in mijn beleving de ontwerp cyclus andersom hebben gedaan. Wij zijn begonnen bij ontwerpen en we eindigde bij analyseren, waardoor ik het idee had dat we de theorie die wij bij analyseren hebben geleerd niet hebben kunnen toepassen in de eerdere fases. Typisch geval van mosterd na de maaltijd. 
 
 **Geleerd**
@@ -42,6 +42,7 @@ Wij hebben ons als team ingeschreven voor de LoRa workshop. De andere workshops 
 Tijdens het analyseren hebben wij weer veel theorie voorgeschoteld gekregen. Wederom vond ik het erg lastig om mijn aandacht bij de les te houden. De twee belangrijkste termen van deze les waren perceptie en cognitie. Perceptie is iets waarnemen en vervolgens besluiten wat je hiermee doet. En cognitie is eigenlijk het vermogen om te leren. Ook hebben we het gehad over een cognitief fenomeen als: autisme, ADHD, add etc. Wederom had ik liever deze theorie eerst gehad voordat ik de andere fases inging. Deze theorie was weer goed toe te passen op iets wat wij eerder die week al hadden gedaan. 
 
 **Reflectie op week 2**
+
 Nog steeds was het vak erg onduidelijk. We hebben in de les de tijd besteed aan het uitvoeren van de opdrachten op de ubipsych wiki waardoor we geen tijd hadden om aan ons eigen concept te werken. Ook als wij aan docenten vroegen wat nou precies de bedoeling was werden er verschillende antwoorden gegeven. Dit leidde tot grote irritaties bij de gehele groep studenten wat zich heeft geuit in een boos Facebook bericht. Op dit punt had naar mijn mening iets moeten gebeuren. 
 
 **Geleerd**
@@ -61,6 +62,7 @@ Bij het testen hebben we deze test vervolgens uitgevoerd. We hebben er voor geko
 Tijdens de analyse fase hebben we voornamelijk weer een aantal termen en hun betekenis moeten leren. Zo hebben we tijdens deze les uitgebreid gepraat over de term ’communicatie’ en wat deze eigenlijk inhoud. Zo werd er aan ons gevraagd wat communicatie nou precies is. De uitkomst was ongeveer dat alles wat iemand naar een ander persoon doet een bepaalde vorm van communicatie kan zijn. Ook hebben we het gehad over verschillende soorten ruis die je kan hebben bij het communiceren. Zo heb je bijvoorbeeld psychologische ruis, fysieke ruis en semantische ruis. Psychologische ruis kan bijvoorbeeld ontstaan bij iemand met autisme. Fysiske ruis kan te maken hebben met een lichamelijke klacht en semantische ruis komt vaak voor tijdens momenten van culturele verschillen. 
 
 **Reflectie op week 3**
+
 Tijdens deze week had ik het idee eigenlijk een beetje naar een bepaald doel toe te werken. Dit kwam ook omdat we de opdrachten op de Git niet meer zo hoog op de prioriteitenlijst hadden staan, maar ons vooral ook bezig hielden met ons eigen concept. 
 
 **Geleerd**
@@ -79,6 +81,7 @@ Ook deze test hebben wij weer afgenomen bij een breed scala aan verschillende me
 Tijdens de laatste les analyseren hebben we het vooral gehad over het overbrengen van emoties van mensen en hoe mensen bepaalde gelaatsuitdrukkingen interpreteren. Wederom was dit een les vol met interessante stof waar ik maar moeilijk mijn gedacht bij kon houden. 
 
 **Reflectie op week 4**
+
 Deze week ging vrij snel voorbij voor mijn gevoel. We hebben in deze week de Git opdrachten weinig open gehad en zijn vol voor ons concept gegaan. Ik vond dit wel fijn omdat we toch lekker bezig waren met de stof van ubicom en design psychologie maar wel binnen ons eigen concept. 
 
 **Geleerd**
