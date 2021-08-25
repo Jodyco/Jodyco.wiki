@@ -1,5 +1,5 @@
 * [Team Blog] (https://stud.hosted.hr.nl/0885687/ubiPsych/)
-* [Persoonlijke Wiki Coen] (https://github.com/Jodyco/Jodyco/wiki/Persoonlijke-Wiki-Coen-van-de-Bovenkamp-(0881074))
+* [Persoonlijke Wiki Coen] (https://github.com/Jodyco/Jodyco/wiki/Persoonlijke-Wiki-(0881074))
 
 
 
